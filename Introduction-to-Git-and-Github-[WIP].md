@@ -9,7 +9,8 @@
 
 ## Definitions
 1. *Repository*: folder or place where project is kept
-2. `HEAD`: the current branch (analogous to the 'working copy' if you're coming from Subversion)
+2. *Branch*: a named (labeled) commit in the commit tree such as `MASTER`, `MAIN`, `issue-1234`, or `Kevin`. Created with the `branch` command (see below).
+2. `HEAD`: the current branch (analogous to the 'working copy' if you're coming from Subversion). Switch between branches using the `branch` command (see below).
 
 ## Shell Commands
 1. To show a list of available commands, execute `git` without any options.
