@@ -5,6 +5,7 @@
 3. Linux/MacOS: tbd
 
 [Free Code Camp: Git and GitHub for Beginners - Crash Course](https://www.youtube.com/watch?v=RGOj5yH7evk)
+
 Full text of Pro Git book is available [here](https://git-scm.com/book/en/v2)
 
 ## Definitions
